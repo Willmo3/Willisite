@@ -42,8 +42,7 @@
             <div>
                 <h1 class="text-3xl card_button mb-5 md:mb-10 w-full">👓 About Me</h1>
                 <p class="info">Hello! I'm Will Morris, a CS Ph.D. student at Georgia Tech advised by Dr. Jacob Laurel. I research strategies for verifying correctness properties of scientific programs at scale.</p>
-                <p class="info">Currently, I'm building a new verification framework for nonlinear, multidimensional hyperbolic PDEs.
-                    My artifacts include the verified PDE solver <a class="link" href="https://github.com/Willmo3/PDEnclose">PDEnclose</a> and the numeric program analysis suite <a class="link" href="https://github.com/Willmo3/DiffDomain">DiffDomain</a>.
+                <p class="info">I'm building HyTide, an abstract interpretation framework for PDE solver programs. HyTide supports multidimensional finite difference and finite volume methods, neural network based fluxes, and new classes of errors such as checkerboard decoupling. The paper is under submission!
                 <p class="info">If you'd like to discuss how formal methods are evolving to support scientific computing and machine learning, feel free to email me at wmorris49@gatech.edu!</p>
                 <p class="info">Outside of work, I enjoy the finer things in life, like Minecraft, Freeciv, and Legos. I also like to touch grass with walks and hikes!</p>
 
@@ -80,29 +79,29 @@
                     <p class="info link"><a href="https://github.com/Beeciv" >Visit the Beeciv Github!</a></p>
                 </div>
             </section>
-            <section aria="PDEnclose" class="card">
-                <button aria="show PDEnclose" class="title card_button">
-                    <h1>🌊 PDEnclose</h1>
-                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">
-                </button>
-                <img class="scaled_img w-0" src="img/BurgersLinearInterp.png" alt="The Burgers equation applied to wave-like initial conditions using PDEnclose.">
-                <div class="card_content">
-                    <p class="info">PDEnclose uses program analysis to guarantee the robustness of numerical PDE solver methods against common failures like shock wave formation.</p>
-                    <p class="info link"><a href="https://github.com/Willmo3/PDEnclose">See PDENclose on GitHub!</a></p>
-                </div>
-            </section>
-            <section aria="DiffDomain" class="card">
-                <button aria="show DiffDomain" class="title card_button">
-                    <h1>📦 DiffDomain</h1>
-                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">
-                </button>
-                <img class="scaled_img w-0" src="img/DiffDomain.png" alt="An example use of diff domain with split interval abstract interpretation">
-                <div class="card_content">
-                    <p class="info">DiffDomain is a library of abstract interpreters for numeric programs and scientific computing.</p>
-                    <p class="info">It reinterprets scalar programs to operate over entire ranges of values!</p>
-                    <p class="info link"><a href="https://github.com/Willmo3/DiffDomain">See DiffDomain on GitHub!</a></p>
-                </div>
-            </section>
+<!--            <section aria="PDEnclose" class="card">-->
+<!--                <button aria="show PDEnclose" class="title card_button">-->
+<!--                    <h1>🌊 PDEnclose</h1>-->
+<!--                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">-->
+<!--                </button>-->
+<!--                <img class="scaled_img w-0" src="img/BurgersLinearInterp.png" alt="The Burgers equation applied to wave-like initial conditions using PDEnclose.">-->
+<!--                <div class="card_content">-->
+<!--                    <p class="info">PDEnclose uses program analysis to guarantee the robustness of numerical PDE solver methods against common failures like shock wave formation.</p>-->
+<!--                    <p class="info link"><a href="https://github.com/Willmo3/PDEnclose">See PDENclose on GitHub!</a></p>-->
+<!--                </div>-->
+<!--            </section>-->
+<!--            <section aria="DiffDomain" class="card">-->
+<!--                <button aria="show DiffDomain" class="title card_button">-->
+<!--                    <h1>📦 DiffDomain</h1>-->
+<!--                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">-->
+<!--                </button>-->
+<!--                <img class="scaled_img w-0" src="img/DiffDomain.png" alt="An example use of diff domain with split interval abstract interpretation">-->
+<!--                <div class="card_content">-->
+<!--                    <p class="info">DiffDomain is a library of abstract interpreters for numeric programs and scientific computing.</p>-->
+<!--                    <p class="info">It reinterprets scalar programs to operate over entire ranges of values!</p>-->
+<!--                    <p class="info link"><a href="https://github.com/Willmo3/DiffDomain">See DiffDomain on GitHub!</a></p>-->
+<!--                </div>-->
+<!--            </section>-->
 
             <!-- HPCarver -->
             <section aria="hpcarver" class="card">
@@ -178,31 +177,31 @@
 <!--                    <p class="info link"><a href="https://github.com/Williserver/Tiers" >See Tiers on GitHub!</a></p>-->
 <!--                </div>-->
 <!--            </section>-->
-            <!-- FirstMake -->
-<!--            <section aria="firstmake" class="card">-->
-<!--                <button aria="Show FirstMake" class="title card_button">-->
-<!--                    <h1>🖥️ FirstMake</h1>-->
-<!--                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">-->
-<!--                </button>-->
-<!--                <img class="scaled_img w-0" src="img/makefile.jpg" alt="A simple makefile">-->
-<!--                <div class="card_content">-->
-<!--                    <p class="info">FirstMake generates small makefiles for C and C++ programs.</p>-->
-<!--                    <p class="info link"><a href="https://github.com/Willmo3/firstmake" >See FirstMake on GitHub!</a></p>-->
-<!--                </div>-->
-<!--            </section>-->
-            <!-- WebWalc -->
-<!--            <section aria="Walc" class="card">-->
-<!--                <button aria="Show Walc" class="title card_button">-->
-<!--                    <h1>🗣️ Walc</h1>-->
-<!--                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">-->
-<!--                </button>-->
-<!--                <img class="scaled_img w-0" src="img/wasm-ferris.png" alt="The Rust mascot Ferris the crab, wearing a hardhat with the WebAssembly logo.">-->
-<!--                <div class="card_content">-->
-<!--                    <p class="info">Walc is a multiplatform programming language built to test the performance of an interpreter run on WebAssembly. CLI and web frontends are supported!</p>-->
-<!--                    <p class="info link"><a href="https://williserver.net/webwalc" >Try online!</a></p>-->
+<!--             FirstMake -->
+            <section aria="firstmake" class="card">
+                <button aria="Show FirstMake" class="title card_button">
+                    <h1>🖥️ FirstMake</h1>
+                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">
+                </button>
+                <img class="scaled_img w-0" src="img/makefile.jpg" alt="A simple makefile">
+                <div class="card_content">
+                    <p class="info">FirstMake generates small makefiles for C and C++ programs.</p>
+                    <p class="info link"><a href="https://github.com/Willmo3/firstmake" >See FirstMake on GitHub!</a></p>
+                </div>
+            </section>
+<!--             WebWalc -->
+            <section aria="Walc" class="card">
+                <button aria="Show Walc" class="title card_button">
+                    <h1>🗣️ Walc</h1>
+                    <img class="h-1/2 filter-white" src="img/chevron-down.svg" alt="down chevron">
+                </button>
+                <img class="scaled_img w-0" src="img/wasm-ferris.png" alt="The Rust mascot Ferris the crab, wearing a hardhat with the WebAssembly logo.">
+                <div class="card_content">
+                    <p class="info">Walc is a programming language built on Rust WebAssembly. CLI and web frontends are supported!</p>
+                    <p class="info link"><a href="https://williserver.net/webwalc" >Try online!</a></p>
 <!--                    <p class="info link"><a href="https://github.com/Willmo3/walc-model" >See the core interpreter!</a></p>-->
-<!--                </div>-->
-<!--            </section>-->
+                </div>
+            </section>
         </section>
     </main>
 </body>
